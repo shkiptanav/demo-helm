@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  short-service:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-05-06T13:03:19.240708689Z"
+    description: service URL shorter
+    digest: 3a606e09daf21a5fd563a286148bc462ebd2c7b9958bee5fbc0c743fcebc2a8b
+    name: short-service
+    type: application
+    urls:
+    - short-service-0.1.1.tgz
+    version: 0.1.1
+generated: "2026-05-06T13:03:19.24026578Z"
